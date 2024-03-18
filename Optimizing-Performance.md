@@ -1,0 +1,3 @@
+To increase performance, follow [this](https://www.bing.com/search?q=brucethemoose&form=QBLH) guide by brucethemoose on optimizing Java runtimes and flags. Using GraalVM is recommended, and GC flags can vary based on your CPU.
+
+*If you are struggling on RAM and/or use an AMD GPU, also consider using Linux, which uses less memory and has better OpenGL drivers for AMD. Be aware to not use Flatpak in CPU-bound scenarios.*
