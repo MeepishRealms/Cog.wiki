@@ -14,7 +14,7 @@ For the best experience, please follow the recommended system specifications bel
 ### GPU Requirements
 |  | Minimum | Recommended | Min. (Shaders) | Rec. (Shaders) | Shaders & 144Hz+ |
 | --- | --- | --- | --- | --- | --- |
-| GPU | Intel UHD 620<br>Radeon Vega 8<br>GT 710 | GTX 1050<br>RX 5300<br>Arc A380<br>Apple M1 | GTX 1060<br>RX 5600 XT<br>Arc A580<br>Apple M1 Pro | RTX 3060<br>RX 6600 XT<br>Arc A770 | RTX 3070 Ti<br>RX 6800 |
+| GPU | Intel UHD 620<br>Radeon Vega 8<br>GT 710 | GTX 1050<br>RX 5300<br>Arc A380<br>Apple M1 | GTX 1060<br>RX 5600 XT<br>Arc A580<br> | RTX 3060<br>RX 6600 XT<br>Arc A770<br>Apple M2 Pro | RTX 3070 Ti<br>RX 6800 |
 
 ### Allocated RAM Requirements
 |  | Minimum | Recommended | High Render Distance | Server Hosting |
