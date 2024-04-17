@@ -19,7 +19,7 @@ For the best experience, please follow the recommended system specifications bel
 ### Allocated RAM Requirements
 |  | Minimum | Recommended | High Render Distance | Server Hosting |
 | --- | --- | --- | --- | --- |
-| RAM | 3GB (SP)<br>4GB (MP)<br>*6/8 Chunks* | 6GB (MP)<br>8GB (SP)<br>*12/12 Chunks* | 8GB - 16GB<br>*12+ Chunks* | 12GB<br>*Large Pages Enabled* |
+| RAM | 3GB (MP)<br>4GB (SP)<br>*6/8 Chunks* | 6GB (MP)<br>8GB (SP)<br>*12/12 Chunks* | 8GB - 16GB<br>*12+ Chunks* | 12GB<br>*Large Pages Enabled* |
 | Java GC | ZGC or G1GC | ZGC | ZGC or G1GC | ZGC or G1GC |
 
 If you are struggling on performance, check the [Optimizing Performance](https://github.com/MeepishRealms/Cog/wiki/Optimizing-Performance) wiki page.
