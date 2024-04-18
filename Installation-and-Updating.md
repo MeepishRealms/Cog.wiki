@@ -44,9 +44,9 @@ Follow these instructions to install Project Cog.
 ## via Prism Launcher
 **Installing and Setting up Prism Launcher**
 1. Download the Prism Launcher Installer (.exe or .msi) at [prismlauncher.org](https://prismlauncher.org/download/).
-2. Download Java 17 from [oracle.com](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)
-3. *If you're running Linux, download Prism Launcher from Flathub, it comes with both Prism and Java 17.*
-4. Run the Java 17 installer.
+2. Download Java 21 from [oracle.com](https://www.oracle.com/java/technologies/downloads/#jdk21-windows)
+3. *If you're running Linux, download Prism Launcher from Flathub, it comes with both Prism and Java 21.*
+4. Run the Java 21 installer.
 5. Run the Prism Launcher Installer.
 6. During the setup, make sure you select Java 17, and set the maximum memory to at least 4096.
 7. Once you reach the main screen, select the gray Steve face in the top right corner and add a new account.
