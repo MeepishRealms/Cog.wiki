@@ -1,5 +1,5 @@
 # Installation
-Follow these instructions to install Project Cog. This page is still WIP.
+Follow these instructions to install Project Cog.
 
 ## via Modrinth App (Recommmended)
 **Installing and Setting Up Modrinth App**
@@ -13,9 +13,19 @@ Follow these instructions to install Project Cog. This page is still WIP.
 **Installing Project Cog**
 1. Switch to the Browse (🔍) tab.
 2. Search for "MeepishRealms".
-3. Find "MeepishRealms' Modded Expansion" and click Install.
+3. Find "MeepishRealms Modded Expansion" and click Install.
+
+**Updating Project Cog**
+1. Click the MeepishRealms Modded Expansion profile.
+2. Switch to the Options tab.
+3. Scroll down until you find "Change Modpack Version", and click it.
+4. Select the latest "Release" version.
 
 ## via Curseforge
+**Installing Curseforge**
+1. Download Curseforge at [curseforge.com](https://www.curseforge.com/download/app)
+2. Run the installer and follow the steps on screen.
+
 **Installing Project Cog**
 1. Download the latest Curseforge release from the [Releases page](https://github.com/MeepishRealms/Cog/releases/latest).
 2. In Curseforge, go to the Minecraft tab.
@@ -44,18 +54,15 @@ Follow these instructions to install Project Cog. This page is still WIP.
 9. Follow the instructions on screen to sign in.
 
 **Installing Project Cog**
-1. Download the latest Modrinth release (`.mrpack`) from the [Releases page](https://github.com/MeepishRealms/Cog/releases/latest).
-2. On Prism Launcher, select "Add Instance".
-3. Go to the "Import from file" tab.
-4. Click Browse.
-5. Find the `.mrpack` file you downloaded and open it. You may need to find "Zip Archive" above "Open" on the file explorer, and switch it to "Modrinth Pack".
-6. Click Import.
-7. Double Click the Instance to start playing.
+1. On Prism Launcher, select "Add Instance".
+2. Go to the "Modrinth" tab.
+3. Search for "MeepishRealms".
+4. Find "MeepishRealms Modded Expansion" and click Install.
+5. Double Click the Instance to start playing.
 
 **Updating Project Cog**
-1. Download the latest Modrinth release (`.mrpack`) from the [Releases page](https://github.com/MeepishRealms/Cog/releases/latest).
-2. On Prism Launcher, right click your instance.
-3. Click Edit.
-4. Go to the "Modrinth" tab.
-5. Click "Update from File".
-6. Find the `.mrpack` file you downloaded and open it. You may need to find "Zip Archive" above "Open" on the file explorer, and switch it to "Modrinth Pack".
+1. On Prism Launcher, right click your instance.
+2. Click Edit.
+3. Go to the "Modrinth" tab.
+4. Click "Update".
+5. Choose the latest version.
