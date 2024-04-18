@@ -1,4 +1,3 @@
-# Installation
 Follow these instructions to install Project Cog.
 
 ## via Modrinth App (Recommmended)
