@@ -57,12 +57,14 @@ Follow these instructions to install Project Cog.
 1. On Prism Launcher, select "Add Instance".
 2. Go to the "Modrinth" tab.
 3. Search for "MeepishRealms".
-4. Find "MeepishRealms Modded Expansion" and click Install.
+4. Find "MeepishRealms Modded Expansion" and select it.
+5. In the bottom right corner, select the latest [release] version.
+6. Click "Okay".
 5. Double Click the Instance to start playing.
 
 **Updating Project Cog**
 1. On Prism Launcher, right click your instance.
 2. Click Edit.
 3. Go to the "Modrinth" tab.
-4. Click "Update".
-5. Choose the latest version.
+4. Select the latest [release] version.
+5. Click "Update Pack".
