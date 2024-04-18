@@ -1,4 +1,4 @@
-**TLDR: Project Cog should run fine on any midrange hardware released in the last 5 years. Make sure your device has at least 6GB of <u>free</u> memory for an optimal experience. You may need to close a lot of background apps to free up your memory.**
+**TLDR: Project Cog should run fine on any midrange hardware released in the last 5 years. Make sure your device has at least 4GB of <u>free</u> memory for an optimal experience. You may need to close a lot of background apps to free up your memory.**
 
 However, if you have weaker hardware or are not sure, follow this rough estimate for what components are needed to run the game.
 
