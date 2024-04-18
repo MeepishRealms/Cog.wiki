@@ -39,7 +39,7 @@ Follow these instructions to install Project Cog.
 **Updating Project Cog**
 - Curseforge does not support updates to Custom Profiles.
 - To update, delete your current "Cog" profile, and repeat the instructions for Installing Project Cog for the first time.
-- *If you have any singleplayer worlds, you will not be able to transfer them unless you manuallly move the `saves` folder from your previous profile to your new one.*
+- *If you have any singleplayer worlds, you will not be able to transfer them unless you manually move the `saves` folder from your previous profile to your new one.*
 
 ## via Prism Launcher
 **Installing and Setting up Prism Launcher**
