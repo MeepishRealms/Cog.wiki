@@ -1,1 +1,1 @@
-Welcome to the Cog wiki!
+Welcome to the Modded Expansion wiki!
